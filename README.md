@@ -15,5 +15,6 @@
 <h2 align="center">About me</h2>
 
 * I'm form state of São Paulo, Brazil.
-* Degree in Systems Analysis and Development.
-* Computer Engineering Student.
+* Degree in Systems Analysis and Development at the Technology College (FATEC) "Arthur de Azevedo".
+* Computer Engineering Student at the **Virtual University of the State of São Paulo** (UNIVESP).
+* Undergraduate research student at the UNIVESP.
